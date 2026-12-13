@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Drift3D_Android_Project_MobileBuild.zip'
+      - 'Drift3D_Android_Project_MobileBuild(2).zip'
       - '.github/workflows/build.yml'
 
 jobs:
@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip Drift3D_Android_Project_MobileBuild.zip -d extracted
+          unzip Drift3D_Android_Project_MobileBuild(2).zip -d extracted
           cp -r extracted/Drift3D_Android/. .
 
       - name: Setup Java
